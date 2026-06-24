@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "favorites": "Favorites",
+    "profile": "Profile",
+    "categories": "Categories"
+  },
+  "home": {
+    "tagline": "Discover the best of Uzbekistan",
+    "featured": "Featured Places",
+    "trending": "Trending Now",
+    "nearby": "Near You",
+    "categories": "Browse Categories",
+    "search_placeholder": "Search restaurants, hotels, parks..."
+  },
+  "place": {
+    "reviews": "Reviews",
+    "no_reviews": "No reviews yet. Be the first!",
+    "write_review": "Write a Review",
+    "open_now": "Open Now",
+    "closed": "Closed",
+    "verify_badge": "Verified",
+    "featured_badge": "Featured",
+    "premium_badge": "Premium",
+    "add_favorite": "Save",
+    "remove_favorite": "Saved",
+    "share": "Share",
+    "directions": "Directions",
+    "call": "Call",
+    "website": "Website",
+    "similar": "Similar Places",
+    "images": "Photos",
+    "working_hours": "Working Hours",
+    "contact": "Contact"
+  },
+  "review": {
+    "rating": "Rating",
+    "your_review": "Your Review",
+    "placeholder": "Share your experience at this place...",
+    "submit": "Submit Review",
+    "update": "Update Review",
+    "delete": "Delete Review",
+    "helpful": "Helpful",
+    "owner_response": "Owner's Response",
+    "min_length": "Review must be at least 10 characters."
+  },
+  "auth": {
+    "login": "Sign In",
+    "login_telegram": "Sign in with Telegram",
+    "logout": "Sign Out",
+    "login_required": "Please sign in to continue",
+    "greeting": "Hello, {name}!"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search places...",
+    "no_results": "No places found.",
+    "filters": "Filters",
+    "category": "Category",
+    "city": "City",
+    "min_rating": "Min Rating",
+    "sort_by": "Sort By",
+    "sort_rating": "Rating",
+    "sort_newest": "Newest",
+    "sort_popular": "Most Viewed",
+    "nearby": "Nearby",
+    "use_location": "Use My Location"
+  },
+  "favorites": {
+    "title": "My Favorites",
+    "empty": "You haven't saved any places yet.",
+    "explore": "Explore Places"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit Profile",
+    "my_reviews": "My Reviews",
+    "settings": "Settings",
+    "language": "Language",
+    "save": "Save Changes"
+  },
+  "business": {
+    "dashboard": "Business Dashboard",
+    "my_places": "My Places",
+    "add_place": "Add Place",
+    "edit_place": "Edit Place",
+    "analytics": "Analytics",
+    "reviews": "Reviews",
+    "settings": "Settings",
+    "overview": "Overview",
+    "total_views": "Total Views",
+    "total_reviews": "Total Reviews",
+    "total_favorites": "Total Favorites",
+    "avg_rating": "Avg Rating",
+    "pending_approval": "Pending Approval"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "users": "Users",
+    "places": "Places",
+    "reviews": "Reviews",
+    "categories": "Categories",
+    "analytics": "Analytics",
+    "approve": "Approve",
+    "reject": "Reject",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "view_all": "View All",
+    "rating": "Rating",
+    "reviews": "reviews",
+    "km_away": "{km} km away",
+    "price_budget": "Budget",
+    "price_mid": "Mid-range",
+    "price_upscale": "Upscale",
+    "price_fine": "Fine Dining"
+  },
+  "days": {
+    "mon": "Monday",
+    "tue": "Tuesday",
+    "wed": "Wednesday",
+    "thu": "Thursday",
+    "fri": "Friday",
+    "sat": "Saturday",
+    "sun": "Sunday"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "home": "Главная",
+    "search": "Поиск",
+    "favorites": "Избранное",
+    "profile": "Профиль",
+    "categories": "Категории"
+  },
+  "home": {
+    "tagline": "Откройте лучшее в Узбекистане",
+    "featured": "Избранные места",
+    "trending": "В тренде",
+    "nearby": "Рядом с вами",
+    "categories": "Категории",
+    "search_placeholder": "Рестораны, отели, парки..."
+  },
+  "place": {
+    "reviews": "Отзывы",
+    "no_reviews": "Отзывов пока нет. Будьте первым!",
+    "write_review": "Написать отзыв",
+    "open_now": "Открыто",
+    "closed": "Закрыто",
+    "verify_badge": "Верифицировано",
+    "featured_badge": "Рекомендуем",
+    "premium_badge": "Премиум",
+    "add_favorite": "Сохранить",
+    "remove_favorite": "Сохранено",
+    "share": "Поделиться",
+    "directions": "Маршрут",
+    "call": "Позвонить",
+    "website": "Сайт",
+    "similar": "Похожие места",
+    "images": "Фото",
+    "working_hours": "Часы работы",
+    "contact": "Контакты"
+  },
+  "review": {
+    "rating": "Оценка",
+    "your_review": "Ваш отзыв",
+    "placeholder": "Поделитесь впечатлениями об этом месте...",
+    "submit": "Отправить отзыв",
+    "update": "Обновить отзыв",
+    "delete": "Удалить отзыв",
+    "helpful": "Полезно",
+    "owner_response": "Ответ владельца",
+    "min_length": "Отзыв должен содержать минимум 10 символов."
+  },
+  "auth": {
+    "login": "Войти",
+    "login_telegram": "Войти через Telegram",
+    "logout": "Выйти",
+    "login_required": "Пожалуйста, войдите, чтобы продолжить",
+    "greeting": "Привет, {name}!"
+  },
+  "search": {
+    "title": "Поиск",
+    "placeholder": "Искать места...",
+    "no_results": "Места не найдены.",
+    "filters": "Фильтры",
+    "category": "Категория",
+    "city": "Город",
+    "min_rating": "Мин. рейтинг",
+    "sort_by": "Сортировка",
+    "sort_rating": "Рейтинг",
+    "sort_newest": "Новые",
+    "sort_popular": "Популярные",
+    "nearby": "Рядом",
+    "use_location": "Использовать моё местоположение"
+  },
+  "favorites": {
+    "title": "Избранное",
+    "empty": "Вы ещё не сохранили ни одного места.",
+    "explore": "Исследовать места"
+  },
+  "profile": {
+    "title": "Профиль",
+    "edit": "Редактировать",
+    "my_reviews": "Мои отзывы",
+    "settings": "Настройки",
+    "language": "Язык",
+    "save": "Сохранить"
+  },
+  "business": {
+    "dashboard": "Кабинет бизнеса",
+    "my_places": "Мои места",
+    "add_place": "Добавить место",
+    "edit_place": "Редактировать",
+    "analytics": "Аналитика",
+    "reviews": "Отзывы",
+    "settings": "Настройки",
+    "overview": "Обзор",
+    "total_views": "Всего просмотров",
+    "total_reviews": "Всего отзывов",
+    "total_favorites": "Всего в избранном",
+    "avg_rating": "Средний рейтинг",
+    "pending_approval": "Ожидает проверки"
+  },
+  "admin": {
+    "dashboard": "Панель администратора",
+    "users": "Пользователи",
+    "places": "Места",
+    "reviews": "Отзывы",
+    "categories": "Категории",
+    "analytics": "Аналитика",
+    "approve": "Одобрить",
+    "reject": "Отклонить",
+    "pending": "На проверке",
+    "approved": "Одобрено",
+    "rejected": "Отклонено"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Что-то пошло не так",
+    "retry": "Повторить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "back": "Назад",
+    "view_all": "Смотреть все",
+    "rating": "Рейтинг",
+    "reviews": "отзывов",
+    "km_away": "{km} км",
+    "price_budget": "Бюджетно",
+    "price_mid": "Средний класс",
+    "price_upscale": "Премиум",
+    "price_fine": "Ресторан высокой кухни"
+  },
+  "days": {
+    "mon": "Понедельник",
+    "tue": "Вторник",
+    "wed": "Среда",
+    "thu": "Четверг",
+    "fri": "Пятница",
+    "sat": "Суббота",
+    "sun": "Воскресенье"
+  }
+}

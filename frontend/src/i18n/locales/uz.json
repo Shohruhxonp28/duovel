@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "search": "Qidiruv",
+    "favorites": "Sevimlilar",
+    "profile": "Profil",
+    "categories": "Kategoriyalar"
+  },
+  "home": {
+    "tagline": "O'zbekistondagi eng yaxshi joylarni kashf eting",
+    "featured": "Tavsiya etilgan joylar",
+    "trending": "Mashhur joylar",
+    "nearby": "Yaqin atrofingizda",
+    "categories": "Kategoriyalar",
+    "search_placeholder": "Restoranlar, mehmonxonalar, parklar..."
+  },
+  "place": {
+    "reviews": "Sharhlar",
+    "no_reviews": "Hali sharh yo'q. Birinchi bo'ling!",
+    "write_review": "Sharh yozing",
+    "open_now": "Ochiq",
+    "closed": "Yopiq",
+    "verify_badge": "Tasdiqlangan",
+    "featured_badge": "Tavsiya etilgan",
+    "premium_badge": "Premium",
+    "add_favorite": "Saqlash",
+    "remove_favorite": "Saqlangan",
+    "share": "Ulashish",
+    "directions": "Yo'nalish",
+    "call": "Qo'ng'iroq",
+    "website": "Vebsayt",
+    "similar": "O'xshash joylar",
+    "images": "Rasmlar",
+    "working_hours": "Ish vaqti",
+    "contact": "Aloqa"
+  },
+  "review": {
+    "rating": "Baho",
+    "your_review": "Sharhingiz",
+    "placeholder": "Bu joy haqida taassurotlaringizni baham ko'ring...",
+    "submit": "Sharh yuborish",
+    "update": "Sharhni yangilash",
+    "delete": "Sharhni o'chirish",
+    "helpful": "Foydali",
+    "owner_response": "Egasi javobi",
+    "min_length": "Sharh kamida 10 ta belgidan iborat bo'lishi kerak."
+  },
+  "auth": {
+    "login": "Kirish",
+    "login_telegram": "Telegram orqali kirish",
+    "logout": "Chiqish",
+    "login_required": "Davom etish uchun tizimga kiring",
+    "greeting": "Salom, {name}!"
+  },
+  "search": {
+    "title": "Qidiruv",
+    "placeholder": "Joylarni qidiring...",
+    "no_results": "Joylar topilmadi.",
+    "filters": "Filtrlar",
+    "category": "Kategoriya",
+    "city": "Shahar",
+    "min_rating": "Min baho",
+    "sort_by": "Saralash",
+    "sort_rating": "Reyting",
+    "sort_newest": "Yangi",
+    "sort_popular": "Mashhur",
+    "nearby": "Yaqin",
+    "use_location": "Mening joylashuvimdan foydalanish"
+  },
+  "favorites": {
+    "title": "Sevimlilar",
+    "empty": "Siz hali hech qanday joy saqlamagansiz.",
+    "explore": "Joylarni kashf eting"
+  },
+  "profile": {
+    "title": "Profil",
+    "edit": "Tahrirlash",
+    "my_reviews": "Mening sharhlarim",
+    "settings": "Sozlamalar",
+    "language": "Til",
+    "save": "Saqlash"
+  },
+  "business": {
+    "dashboard": "Biznes kabineti",
+    "my_places": "Mening joylarim",
+    "add_place": "Joy qo'shish",
+    "edit_place": "Tahrirlash",
+    "analytics": "Tahlil",
+    "reviews": "Sharhlar",
+    "settings": "Sozlamalar",
+    "overview": "Umumiy ko'rinish",
+    "total_views": "Jami ko'rishlar",
+    "total_reviews": "Jami sharhlar",
+    "total_favorites": "Jami sevimlilar",
+    "avg_rating": "O'rtacha reyting",
+    "pending_approval": "Tasdiq kutilmoqda"
+  },
+  "admin": {
+    "dashboard": "Admin paneli",
+    "users": "Foydalanuvchilar",
+    "places": "Joylar",
+    "reviews": "Sharhlar",
+    "categories": "Kategoriyalar",
+    "analytics": "Tahlil",
+    "approve": "Tasdiqlash",
+    "reject": "Rad etish",
+    "pending": "Kutilmoqda",
+    "approved": "Tasdiqlangan",
+    "rejected": "Rad etilgan"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Nimadir xato ketdi",
+    "retry": "Qayta urinish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "back": "Orqaga",
+    "view_all": "Hammasini ko'rish",
+    "rating": "Reyting",
+    "reviews": "sharh",
+    "km_away": "{km} km",
+    "price_budget": "Arzon",
+    "price_mid": "O'rta",
+    "price_upscale": "Premium",
+    "price_fine": "Yuqori darajali"
+  },
+  "days": {
+    "mon": "Dushanba",
+    "tue": "Seshanba",
+    "wed": "Chorshanba",
+    "thu": "Payshanba",
+    "fri": "Juma",
+    "sat": "Shanba",
+    "sun": "Yakshanba"
+  }
+}

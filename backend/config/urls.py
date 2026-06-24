@@ -1,0 +1,36 @@
+"""DUOVEL URL Configuration."""
+from django.conf import settings
+from django.conf.urls.static import static
+from django.contrib import admin
+from django.urls import include, path
+from django.utils.translation import gettext_lazy as _
+from drf_spectacular.views import (
+    SpectacularAPIView,
+    SpectacularRedocView,
+    SpectacularSwaggerView,
+)
+
+from utils.views import HealthCheckView
+
+admin.site.site_header = _("DUOVEL Admin")
+admin.site.site_title = _("DUOVEL")
+admin.site.index_title = _("Welcome to DUOVEL Admin")
+
+urlpatterns = [
+    # Admin
+    path("admin/", admin.site.urls),
+    # Health check
+    path("api/health/", HealthCheckView.as_view(), name="health-check"),
+    # API v1
+    path("api/v1/", include("config.api_router")),
+    # API Documentation
+    path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
+    path("api/docs/", SpectacularSwaggerView.as_view(url_name="schema"), name="swagger-ui"),
+    path("api/redoc/", SpectacularRedocView.as_view(url_name="schema"), name="redoc"),
+    # i18n
+    path("i18n/", include("django.conf.urls.i18n")),
+]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

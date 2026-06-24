@@ -1,0 +1,35 @@
+# Core
+.env
+.venv/
+venv/
+env/
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/staticfiles/
+backend/media/
+backend/db.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/npm_install_out.txt
+
+# Bot
+bot/venv/
+
+# AI context
+.gemini/
+.agent/
+.agents/
+_agent/
+_agents/
+
+# Scratch files
+test_db.py
